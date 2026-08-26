@@ -2,7 +2,7 @@
 **OVERSCALED** è un videogioco RPG 2D a turni focalizzato sulla progressione continua e sullo scaling progressivo delle statistiche. Il gioco offre un'esperienza di esplorazione e combattimento dinamica su mappa a griglia, in cui il giocatore affronta creature ostili che diventano sempre più forti man mano che si collezionano vittorie, creando una sfida tattica ad ingrandimento costante.
 
 Il progetto è stato sviluppato seguendo le regole del Clean Code, dei principi SOLID e il pattern MVC.
-## Descrizione delle funzionalità implementate
+# Descrizione delle funzionalità implementate
 Il sistema offre un'esperienza di gioco incentrata sullo scaling progressivo delle statistiche del personaggio e dei nemici:
 * **Configurazione e Scelta Equipaggiamento**: Inserimento del nome utente e selezione iniziale dell'arma (Spada, Lancia e Scudo, Ascia ), ognuna caratterizzata da un set unico di statistiche base e formule di scaling.
 * **Esplorazione Mappa 2D**: Movimento su griglia interattiva tramite tastiera (tasti WASD oppure Frecce direzionali) renderizzata dinamica su Canvas 2D.

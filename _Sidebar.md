@@ -1,4 +1,4 @@
-### 📚 Navigazione Wiki
+### Navigazione Wiki
 
 * **[Home](Home)**
 * **[Responsabilità e Classi](Responsabilità-e-Classi)**

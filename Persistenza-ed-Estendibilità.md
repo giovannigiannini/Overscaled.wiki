@@ -14,12 +14,5 @@ L'architettura segue il principio **Open/Closed (SOLID)**, così da poter aggiun
 * **Nuove Armi:** Per inserire un'arma basta estendere `Weapon` (es. *Bow*, *Staff*) e impostare le statistiche base e le formule di scaling personalizzate per danno e salute.
 * **Nuove Schermate UI:** Grazie alla separazione con il pattern MVC e alla gestione tramite `SceneManager`, per aggiungere una nuova schermata basta creare la relativa classe `View` e registrarla nello `SceneManager`.
 
-## TODO Possibili Sviluppi futuri
 
-Piccoli miglioramenti da aggiungere in futuro per arricchire l'esperienza di gioco:
-
-* **Nuovi Nemici e Armi:** Aggiungere un paio di classi extra (es. *Bow* per l'arma o *Dragon* per il nemico) per aumentare la varietà(come detto in precedenza).
-* **Effetti visivi sul Canvas:** Piccole animazioni di impatto o testi con i danni che "volano" via durante gli attacchi.
-* **Consumabili rapidi:** Una pozione di cura monouso da attivare in mappa prima di uno scontro.
-* **Schermata di opzioni:** Un semplice menu per resettare la classifica locale.
 

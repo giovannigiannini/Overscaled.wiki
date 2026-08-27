@@ -2,7 +2,7 @@
 
 ## Strumenti utilizzati
 
-* **Gemini (Google)** — Usato per confrontarmi su alcune idee di design, bilanciare le formule, capire meglio JavaFX e risolvere qualche bug rognoso.
+* **Gemini (Google)** — Usato per confrontarmi su alcune idee di design, bilanciare le formule, capire meglio JavaFX e risolvere qualche bug.
 * **GitHub Copilot** — Usato nell'IDE semplicemente per velocizzare l'autocompletamento del codice semplice.
 
 ## In cosa mi hanno aiutato

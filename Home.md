@@ -10,3 +10,13 @@ Il sistema offre un'esperienza di gioco incentrata sullo scaling progressivo del
 * **Sistema di Combattimento a Turni**: Il giocatore sferra il primo attacco il danno resta costante in tutto il combattimento, il nemico risponderà e ad ogni turno in cui attacca farà più danno.
 * **Scaling e Progressione**: Alla vittoria di ogni scontro, il giocatore (e tutte le tipologie di nemico) incrementa in modo permanente punti vita massimi e danno d'attacco, curando una percentuale della salute mancante in base al nemico sconfitto.
 * **Persistenza e Classifica**: Salvataggio automatico delle partite su file locale alla sconfitta del giocatore, con visualizzazione della classifica aggiornata nella schermata di benvenuto con apposito pulsante classifica.
+
+
+## TODO Possibili Sviluppi futuri
+
+Piccoli miglioramenti da aggiungere in futuro per arricchire l'esperienza di gioco:
+
+* **Nuovi Nemici e Armi:** Aggiungere un paio di classi extra (es. *Bow* per l'arma o *Dragon* per il nemico) per aumentare la varietà(come detto in precedenza).
+* **Effetti visivi sul Canvas:** Piccole animazioni di impatto o testi con i danni che "volano" via durante gli attacchi.
+* **Consumabili rapidi:** Una pozione di cura monouso da attivare in mappa prima di uno scontro.
+* **Schermata di opzioni:** Un semplice menu per resettare la classifica locale.

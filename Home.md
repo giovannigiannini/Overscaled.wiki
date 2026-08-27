@@ -16,7 +16,7 @@ Il sistema offre un'esperienza di gioco incentrata sullo scaling progressivo del
 
 Piccoli miglioramenti da aggiungere in futuro per arricchire l'esperienza di gioco:
 
-* **Nuovi Nemici e Armi:** Aggiungere un paio di classi extra (es. *Bow* per l'arma o *Dragon* per il nemico) per aumentare la varietà(come detto in precedenza).
+* **Nuovi Nemici e Armi:** Aggiungere un paio di classi extra (es. *Bow* per l'arma o *Dragon* per il nemico) per aumentare la varietà.
 * **Effetti visivi sul Canvas:** Piccole animazioni di impatto o testi con i danni che "volano" via durante gli attacchi.
 * **Consumabili rapidi:** Una pozione di cura monouso da attivare in mappa prima di uno scontro.
 * **Schermata di opzioni:** Un semplice menu per resettare la classifica locale.

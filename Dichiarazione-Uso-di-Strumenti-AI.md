@@ -17,11 +17,10 @@
 * Risoluzione di problemi di configurazione nel file `build.gradle` e nella gestione dei moduli JavaFX per il caricamento degli asset grafici.
 
 ### 3. Confronto su idee di codice e logica dei metodi
-* **Metodo di vittoria in `Player.java`:** Chiesto un confronto su come organizzare la logica post-vittoria, arrivando all'idea di applicare i bonus di HP e Danno richiamando i metodi dell'arma e del nemico appena sconfitto.
 * **Flusso del combattimento (`BattleController.java`):** Chiarimenti su come strutturare la sequenza dei turni, dividendo l'attacco del giocatore dalla risposta del nemico.
 * **Comportamento dei nemici (`Gorilla.java`, `Wolf.java`, `Snake.java`):** Idee su come diversificare gli attacchi (es. colpi critici ogni N turni) per dare personalità a ogni nemico.
 * **Formule per le armi (`Sword.java`, `Axe.java`, `SpearAndShield.java`):** Suggerimenti sulle formule matematiche per lo scaling, evitando che le armi diventassero subito troppo forti o piatte.
-* **Interfaccia e Dialoghi in `WelcomeView.java`:** Idee su come sfruttare i popup modali (`Modality.APPLICATION_MODAL`) per mostrare la guida di gioco (`showHelpDialog()`) e la classifica TOP 10 (`showLeaderboardDialog()`) pescando i dati da `SaveManager`.
+* **Interfaccia e Dialoghi in `WelcomeView.java`:** Idee su come sfruttare i popup modali (`Modality.APPLICATION_MODAL`) per mostrare la guida di gioco (`showHelpDialog()`) e la classifica TOP 10 (`showLeaderboardDialog()`) prendendo i dati da `SaveManager`.
 * **Rendering Mappa e Input in `GameView.java`:** Consigli su come disegnare la griglia 2D tramite `GraphicsContext` su `Canvas` e gestire il movimento in `handleKeyPress` per far scattare il combattimento al contatto con i nemici.
 * **Gestione Interfaccia in `BattleView.java`:** Consigli sull'aggiornamento dell'HUD, l'auto-scroll del log di combattimento (`logArea`) e la centratura dei componenti.
 * **Type Erasure e JSON in `SaveManager.java`:** Spiegazione teorica del `TypeToken` per superare la *Type Erasure* in Java, permettendo a Gson di ricostruire la lista `ArrayList<PlayerData>` senza lanciare `ClassCastException` o rovinare i salvataggi.

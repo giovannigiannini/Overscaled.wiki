@@ -5,10 +5,10 @@ Questa pagina descrive l'organizzazione architetturale di OVERSCALED, la suddivi
 
 Il progetto usa il pattern **Model-View-Controller (MVC)** affiancato da un gestore della navigazione centralizzato per tenere ben separata la logica di gioco dall'interfaccia grafica:
 
-* **Model** (`model`): È il cuore del gioco. Qui ci sono le entità e tutte le regole di dominio, dai calcoli dei danni alle formule di scaling e alla gestione della salute.
-* **View** (`view`): Pensa solo alla parte visuale. Si occupa del rendering su Canvas 2D, dei layout dell'HUD, dei pulsanti, della schermata delle armi e della classifica.
-* **Controller** (`controller`): Fa da ponte. Prende gli input dell'utente, aggiorna il Model e passa alla View solo i dati che le servono per ridisegnare la schermata.
-* **SceneManager**: Gestisce lo `Stage` di JavaFX e le transizioni tra le varie viste (Welcome, Selezione Arma, Mappa di Gioco, Battaglia e Game Over).
+* `model`: È il cuore del gioco. Qui ci sono le entità e tutte le regole di dominio, dai calcoli dei danni alle formule di scaling e alla gestione della salute.
+* `view`: Pensa solo alla parte visuale. Si occupa del rendering su Canvas 2D, dei layout dell'HUD, dei pulsanti, della schermata delle armi e della classifica.
+* `controller`: Fa da ponte. Prende gli input dell'utente, aggiorna il Model e passa alla View solo i dati che le servono per ridisegnare la schermata.
+* `SceneManager.java`: Gestisce lo `Stage` di JavaFX e le transizioni tra le varie viste (Welcome, Selezione Arma, Mappa di Gioco, Battaglia e Game Over).
 
 # Classi sviluppate e Responsabilità
 
@@ -19,6 +19,7 @@ Il progetto usa il pattern **Model-View-Controller (MVC)** affiancato da un gest
 | `Character` | Classe astratta per entità con statistiche e salute |
 | `Player` | Estende Character, gestisce il contatore delle vittorie, lo scaling delle statistiche con l'arma e il ripristino della salute in base al nemico sconfitto |
 | `Enemy` | Classe astratta per i nemici del gioco, contiene i bonus che poi riceverà il Player |
+| `EnemyType` | Enum per la gestione degli incontri dei nemici sulla mappa e la definizione delle statistiche base e dei parametri di scaling di ciascuna tipologia. |
 | `Gorilla` | Tipo di nemico specifico (nemico con più danno e forza) |
 | `Snake` | Tipo di nemico specifico (nemico con meno danno e forza) |
 | `Wolf` | Tipo di nemico specifico equilibrato |
@@ -28,6 +29,7 @@ Il progetto usa il pattern **Model-View-Controller (MVC)** affiancato da un gest
 | `Sword` | Arma specifica equilibrata |
 | `PlayerData` | Record, contiene i dati del giocatore per la persistenza (JSON) |
 | `Stats` | Record per la gestione degli attributi numerici (HP, Danno) |
+| `TurnResult` | Record per la gestione del turno di combattimento, è un tramite per tra la BattleView il BattleController |
 
 ### View
 La responsabilità principale per le viste è pensare all'interfaccia e chiamare lo SceneManager in base ai click dei vari bottoni
